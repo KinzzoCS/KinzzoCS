@@ -30,6 +30,7 @@ Estudiante de honor de **Ingeniería en Redes Inteligentes y Ciberseguridad** en
 | **Vinomonitor** | Líder de Desarrollo, Front-End e IA | Plataforma AgTech para monitoreo preventivo de viñedos con visión por computadora y APIs meteorológicas en tiempo real. |
 | **GeoLatido** | Desarrollador de IA · NASA Space Apps 2026 | Análisis global de imágenes de radar de apertura sintética (SAR) con IA para veredictos geoespaciales. |
 | **CasaIoT** | Creador y Desarrollador | Asistente de domótica con reconocimiento y autenticación biométrica por voz. |
+| **La Poderosa 90.3** (2025–2026) | Producción y Transmisión en Vivo | Producción y transmisión en vivo de los partidos de béisbol de la LEB Estatal Chihuahua: cámaras, OBS, streaming, edición de video, marketing y branding. |
 | **Consultoría Región Parral** | Desarrollador e Ing. de Infraestructura | Modernización de punto de venta, redes locales, servidores y relojes checadores biométricos. |
 | **[Mineros TV](https://minerostv.com.mx)** | Desarrollo e Infraestructura | Desarrollo, puesta en marcha y mantenimiento de la plataforma web. |
 
@@ -50,6 +51,7 @@ Estudiante de honor de **Ingeniería en Redes Inteligentes y Ciberseguridad** en
   <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white">
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
   <img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white">
+  <img src="https://img.shields.io/badge/OBS%20Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white">
   <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white">
   <img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white">
 </p>
@@ -57,7 +59,7 @@ Estudiante de honor de **Ingeniería en Redes Inteligentes y Ciberseguridad** en
 **IA y datos:** análisis de datos · agentes y orquestación de flujos · visión por computadora · datos geoespaciales · biometría por voz<br>
 **Infraestructura y DevOps:** Docker · despliegue en Render y Vercel · switches, módems y servidores · despliegue a producción · ciberseguridad · análisis forense digital<br>
 **IoT:** domótica · sensores y dispositivos conectados<br>
-**Herramientas:** paquetería Office · Git y GitHub
+**Herramientas:** paquetería Office · Git y GitHub · OBS y plataformas de streaming · edición de video
 
 ### Formación
 
