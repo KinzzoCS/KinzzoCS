@@ -42,17 +42,22 @@ Estudiante de honor de **Ingeniería en Redes Inteligentes y Ciberseguridad** en
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
   <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+  <img src="https://img.shields.io/badge/Microsoft%20Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white">
   <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white">
   <img src="https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white">
 </p>
 
-**IA:** agentes y orquestación de flujos · visión por computadora · datos geoespaciales · biometría por voz<br>
-**Infraestructura y DevOps:** Docker · switches, módems y servidores · despliegue a producción · ciberseguridad · análisis forense digital<br>
-**IoT:** domótica · sensores y dispositivos conectados
+**IA y datos:** análisis de datos · agentes y orquestación de flujos · visión por computadora · datos geoespaciales · biometría por voz<br>
+**Infraestructura y DevOps:** Docker · despliegue en Render y Vercel · switches, módems y servidores · despliegue a producción · ciberseguridad · análisis forense digital<br>
+**IoT:** domótica · sensores y dispositivos conectados<br>
+**Herramientas:** paquetería Office · Git y GitHub
 
 ### Formación
 
