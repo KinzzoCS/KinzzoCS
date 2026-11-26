@@ -28,8 +28,8 @@ Estudiante de honor de **Ingeniería en Redes Inteligentes y Ciberseguridad** en
 | Proyecto | Rol | Descripción |
 |---|---|---|
 | **Vinomonitor** | Líder de Desarrollo, Front-End e IA | Plataforma AgTech para monitoreo preventivo de viñedos con visión por computadora y APIs meteorológicas en tiempo real. |
-| **GeoLatido** | Desarrollador de IA · NASA Space Apps 2026 | Análisis global de imágenes de radar de apertura sintética (SAR) con IA para veredictos geoespaciales. |
-| **CasaIoT** | Creador y Desarrollador | Asistente de domótica con reconocimiento y autenticación biométrica por voz. |
+| **[GeoLatido](https://github.com/KinzzoCS/nisar-veredictos)** | Desarrollador de IA · NASA Space Apps 2026 | Análisis global de imágenes de radar de apertura sintética (SAR) con IA para veredictos geoespaciales. |
+| **[CasaIoT](https://github.com/KinzzoCS/CasaIoT-UTP)** | Creador y Desarrollador | Asistente de domótica con reconocimiento y autenticación biométrica por voz. |
 | **La Poderosa 90.3** (2025–2026) | Producción y Transmisión en Vivo | Producción y transmisión en vivo de los partidos de béisbol de la LEB Estatal Chihuahua: cámaras, OBS, streaming, edición de video, marketing y branding. |
 | **Consultoría Región Parral** | Desarrollador e Ing. de Infraestructura | Modernización de punto de venta, redes locales, servidores y relojes checadores biométricos. |
 | **[Mineros TV](https://minerostv.com.mx)** | Desarrollo e Infraestructura | Desarrollo, puesta en marcha y mantenimiento de la plataforma web. |
